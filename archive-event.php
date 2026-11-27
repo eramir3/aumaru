@@ -4,7 +4,7 @@
     style="font-family: abril-fatface"
     class="text-center text-white text-5xl font-semibold mb-12"
   >
-     ÉVÉNEMENTS
+     EVENTS
   </h1>
   <div class="flex justify-center">
     <div
