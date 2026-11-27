@@ -42,7 +42,7 @@
                 $post_categories = get_the_category();
                 if (!empty( $post_categories )) {
                   foreach ( $post_categories as $cat ) {
-                    echo 'Catégories: <a href="' . esc_url( get_category_link( $cat->term_id ) ) . '" class="mr-2 text-[#efc897] hover:underline">';
+                    echo 'Categories: <a href="' . esc_url( get_category_link( $cat->term_id ) ) . '" class="mr-2 text-[#efc897] hover:underline">';
                     echo esc_html( $cat->name );
                     echo '</a>';
                   }
@@ -53,14 +53,14 @@
             <div class="text-white text-xl mb-2">
               <?php the_excerpt(); ?>
             </div>
-            <a href="<?php the_permalink(); ?>" class="text-[#efc897] hover:underline">Lire la suite »</a>
+            <a href="<?php the_permalink(); ?>" class="text-[#efc897] hover:underline">Read more »</a>
           </div>
       <?php }
       ?>
     </main>
     <aside class="mb-10">
       <div class="lg:pl-2 lg:ml-10">
-        <h2 class="text-white text-3xl pb-2">Catégories</h2>
+        <h2 class="text-white text-3xl pb-2">Categories</h2>
         <?php
           $categories = get_categories();
           foreach($categories as $category) {

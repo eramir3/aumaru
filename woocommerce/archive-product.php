@@ -42,7 +42,7 @@ if ( $is_pulp_category ) {
 }
 ?>
 </h1>
-<nav class="flex flex-col lg:flex-row justify-center gap-4 mt-6" aria-label="Catégories de produits">
+<nav class="flex flex-col lg:flex-row justify-center gap-4 mt-6" aria-label="Product categories">
 	<?php if ( $pulp_category ) : ?>
 		<a class="text-[#EFC897] hover:underline" href="<?php echo esc_url( get_term_link( $pulp_category ) ); ?>"><?php echo esc_html( $pulp_category->name ); ?></a>
 	<?php endif; ?>
