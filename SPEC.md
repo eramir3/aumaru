@@ -10,7 +10,7 @@ Aumarú is a WordPress theme for a French-language fruit storefront with fruit p
 - **Navigation:** Links to About Us, a recipe article, Learn More, Events, Services, Contact, and Cart. The PRODUITS dropdown follows the same hover and mobile tap behavior as CONNAÎTRE PLUS and links directly to both product categories. The cart badge updates through WooCommerce cart fragments (`header.php`, `functions.php`).
 - **Content pages:** Dedicated About Us, Contact, and Services templates; a generic page template for other pages. The blog index lists posts, categories, excerpts, and featured images; single posts show the full content.
 - **Events:** A public `event` post type at `/events`. The archive shows excerpts, optional featured images, and dates from the `event_date` custom field. Its main query includes only events dated today or later and sorts by that field in ascending order (`functions.php`, `archive-event.php`). The archive uses Advanced Custom Fields' `get_field()`.
-- **Shop:** `/shop/` permanently redirects to `/product-category/fruit-pulp/`. Category URLs are `/product-category/fruit-pulp/` and `/product-category/dried-fruits/`; display names and copy remain French. WooCommerce archive and product templates present the category catalogs and product details. Product pages show French and English nutrition images when matching files exist at `src/assets/images/nutrition-facts/<slug>-fr.webp` and `<slug>-en.webp`.
+- **Shop:** `/shop/` permanently redirects to `/product-category/fruit-pulp/`. Category URLs are `/product-category/fruit-pulp/` and `/product-category/dried-fruits/`; category display names are Fruit Pulp and Dried Fruits. WooCommerce archive and product templates present the category catalogs and product details. Product pages show French and English nutrition images when matching files exist at `src/assets/images/nutrition-facts/<slug>-fr.webp` and `<slug>-en.webp`.
 - **Cart and checkout:** Theme overrides style the cart, empty cart, and checkout form while retaining WooCommerce hooks and purchase behavior. The cart displays quantity guidance in French.
 
 ## Order quantity rules
@@ -31,7 +31,7 @@ Postal codes are normalized before matching. A missing postal code produces no q
 - WooCommerce is required for the store. Advanced Custom Fields is required by the event archive's date display. The `event_date` field must match the WordPress content; optional nutrition images follow product slugs.
 - The theme contains French copy and some English WooCommerce strings. It is not a complete localization system.
 - `docker-compose.yml` provides local MariaDB, WordPress, and a WP-CLI setup service. The local `wp-content` snapshot and SQL dump are ignored by Git and are not part of the distributable theme.
-- `scripts/migrate-product-categories.php` renames the existing pulp category without changing its product assignments and creates the dried fruit category. Run it in each WordPress environment after deployment.
+- `scripts/migrate-product-categories.php` ensures the English Fruit Pulp and Dried Fruits categories exist using their English slugs, updating names without changing existing term IDs or product assignments. It does not migrate legacy French slugs. Run it in each WordPress environment after deployment.
 
 ## Expected behavior for changes
 
