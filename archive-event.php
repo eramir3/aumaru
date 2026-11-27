@@ -12,7 +12,7 @@
       class="text-white p-6 mx-2 mt-12 max-w-3xl"
     >
       <p class="text-xl" style="font-family: nexa-light">
-        Voyez ce qui se passe dans notre monde
+        Look at what's happening in our world
       </p>
     </div>
   </div>

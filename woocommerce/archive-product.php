@@ -32,13 +32,13 @@ $dried_category    = get_term_by( 'slug', 'dried-fruits', 'product_cat' );
 >
 <?php
 if ( $is_pulp_category ) {
-	echo 'PULPE DE FRUIT';
+	echo 'FRUIT PULP';
 } elseif ( $is_dried_category ) {
-	echo 'FRUITS SÉCHÉS';
+	echo 'DRIED FRUITS';
 } elseif ( is_product_category() ) {
 	echo esc_html( single_term_title( '', false ) );
 } else {
-	echo 'NOS PRODUITS';
+	echo 'OUR PRODUCTS';
 }
 ?>
 </h1>
@@ -55,32 +55,32 @@ if ( $is_pulp_category ) {
 	class="text-white p-6 lg:mx-20 mx-2 mt-12 bg-[#131313]/50"
 >
 	<?php if ( $is_pulp_category ) : ?>
-		<h2 class="text-[#EFC897] font-extrabold text-3xl">PULPE DE FRUIT</h2>
+		<h2 class="text-[#EFC897] font-extrabold text-3xl">FRUIT PULP</h2>
 		<p class="pt-8 text-xl" style="font-family: nexa-light">
-			La pulpe de fruit congelée est un produit non fermenté, ni concentré ni dilué, obtenu à
-			partir de la partie interne et comestible qui recouvre, dans la plupart des cas, les graines des fruits.
-			Nos fruits sont choisis avec les plus hauts standards de qualité pour garantir un produit 100% frais,
-			naturel et sain. Cliquez sur les images pour en savoir plus sur nos produits.
+			Frozen fruit pulp is an unfermented, undiluted product, neither concentrated nor diluted, 
+			obtained from the edible inner part that, in most cases, covers the seeds of the fruit. Our fruits are 
+			selected according to the highest quality standards to guarantee a 100% fresh, natural, and healthy product. 
+			Click on the images to learn more about our products.
 		</p>
 	<?php elseif ( $is_dried_category ) : ?>
-		<h2 class="text-[#EFC897] font-extrabold text-3xl">FRUITS SÉCHÉS</h2>
-		<p class="pt-8 text-xl" style="font-family: nexa-light">Découvrez notre sélection de fruits séchés. Cliquez sur un produit pour en savoir plus.</p>
+		<h2 class="text-[#EFC897] font-extrabold text-3xl">DRIED FRUITS</h2>
+		<p class="pt-8 text-xl" style="font-family: nexa-light">Discover our selection of dried fruits. Click on a product to learn more.</p>
 	<?php endif; ?>
 	<br/>
 	<?php if ( $is_pulp_category ) : ?>
-		<p class="text-[#EFC897] font-extrabold">La commande minimale pour la région lyonnaise est de 3 produits. Pour le reste de l'Europe, elle est de 6 produits.</p>
-		<p class="text-[#EFC897] font-extrabold">La commande maximum est de 25 produits.</p>
+		<p class="text-[#EFC897] font-extrabold">The minimum order for the Lyon region is 3 products. For the rest of Europe, it is 6 products.</p>
+		<p class="text-[#EFC897] font-extrabold">The maximum order is 25 products.</p>
 	<?php elseif ( $is_dried_category ) : ?>
 		<p class="mt-6 text-xl" style="font-family: nexa-light">
-			Livraison gratuite à Lyon et ses alentours à partir de 20 € de commande.
-			Pour le reste de la France, livraison gratuite à partir de 75 € de commande.
-			Professionnels? Envois vers d'autres pays? N'hésitez pas à nous contacter
-			<a href="https://aumaru.com.co/contact/"  class="text-[#EFC897] underline" target="_blank" rel="noopener noreferrer">ici</a>.
+			Free delivery in Lyon and surrounding areas for orders over €20. For the rest of France, 
+			free delivery for orders over €75. Business customers? Shipping to other countries? 
+			Don't hesitate to contact us
+			<a href="https://aumaru.com.co/contact/"  class="text-[#EFC897] underline" target="_blank" rel="noopener noreferrer">here</a>.
 		</p>
 	<?php endif; ?>
 	<?php if ( $is_pulp_category ) : ?>
 		<p class="mt-6 text-xl" style="font-family: nexa-light">
-			Pour consulter le tableau nutritionnel de chaque produit, veuillez cliquer sur le produit correspondant.
+			To view the nutritional information for each product, please click on the corresponding product.
 		</p>
 	<?php endif; ?>
 </div>

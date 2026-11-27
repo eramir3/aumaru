@@ -11,8 +11,8 @@
     </div>
     <div class="flex flex-col items-center mt-12 lg:mt-6 lg:mr-32">
       <img class="w-28" src="<?php echo get_theme_file_uri('/src/assets/images/green-logo.png'); ?>" />
-      <p class="pt-4">CI RADCO - GRANSAMAN PULPE DE FRUIT</p>
-      <p style="font-family: nexa-light">TOUS LES DROITS SONT RESERVÉS</p>
+      <p class="pt-4">CI RADCO - GRANSAMAN FRUIT PULP</p>
+      <p style="font-family: nexa-light">ALL RIGHTS RESERVED</p>
       <p>Copyright &copy; <?php echo date('Y'); ?></p>
     </div>
     <div class="flex justify-center gap-6 my-12">

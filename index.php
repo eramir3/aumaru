@@ -12,8 +12,8 @@
       class="text-white p-6 mx-2 mt-12 max-w-3xl"
     >
       <p class="text-xl" style="font-family: nexa-light">
-        Si tu es intéressé(e) par notre entreprise, tu trouveras ici différents articles parus dans les médias,
-        ainsi que des recettes et des nouvelles concernant nos produits.
+        If you are interested in our company, you will find here various articles published in the media, 
+        as well as recipes and news about our products.
       </p>
     </div>
   </div>

@@ -25,9 +25,9 @@
             </h2>
             <div class="ml-12 mt-12 border-t-[1px] border-white max-w-76 hidden lg:block"></div>
             <p class="mb-12 pt-8 pl-12">
-            Mettre à disposition de nos clients les meilleurs produits 100% naturels faits à 
-            partir de fruits tropicaux de la plus haute qualité, tout en soutenant la production des 
-            paysans de la région du Tequendama en Colombie.
+            To provide our customers with the best 100% natural products made from the highest 
+            quality tropical fruits, while supporting the production of farmers in the Tequendama 
+            region of Colombia.
             </p>
           </div>
           <div class="lg:flex-1">
@@ -38,7 +38,7 @@
             </h2>
             <div class="ml-12 mt-12 border-t-[1px] border-white max-w-76 hidden lg:block"></div>
             <p class="mb-12 pt-8 pl-12">
-              Nous voulons partager avec le monde la richesse des fruits tropicaux de la Colombie.
+              We want to share with the world the richness of Colombia's tropical fruits.
             </p>
           </div>
         </div>
@@ -46,34 +46,29 @@
           <h2
             class="text-[#EFC897] font-extrabold text-3xl bg-[#D9D9D9]/30 pl-12 pt-2 max-w-96"
           >
-            NOTRE HISTOIRE
+            OUR HISTORY
           </h2>  
             <div class="mb-12 pt-8 pl-12 lg:columns-2 columns-1">
-              L’histoire de ce projet a plus de 30 ans et englobe trois générations d’une même famille
-              d’entrepreneurs colombiens. Inspirés du potentiel et de la richesse naturelle de la
-              Colombie, et après de plusieurs années de travail marqués par des événements
-              mondiales, le chapitre qui aujourd’hui prennent la forme d’Aumarú – pulpe de fruit a
-              commencé au début de 2023 à Lyon, France.
+              The story of this project spans over 30 years and encompasses three generations of the same 
+              Colombian entrepreneurial family. Inspired by Colombia's potential and natural wealth, 
+              and after several years of work marked by global events, the chapter that today takes the form of 
+              Aumarú – fruit pulp – began in early 2023 in Lyon, France.
               <br/>
               <br/>
-              Du fait de ses vallées comme à ses montagnes, en passant par ses esplanades, la
-              Colombie est un des pays avec la plus grande variété de fruits au monde. Notre rêve a
-              été de partager cette richesse naturelle avec le monde, en proposant une gamme 100%
-              naturelle, sans sucres ajoutés de pulpes de fruits afin d’offrir à nos clients une
-              expérience authentique de la gastronomie colombienne. Grâce au savoir-faire des
-              producteurs colombiens, avec lesquels nous travaillons de la main, nos pulpes ont la
-              véritable saveur des fruits de la Colombie.
+              From its valleys and mountains to its vast plains, Colombia boasts one of the greatest 
+              varieties of fruit in the world. Our dream has been to share this natural bounty with 
+              the world by offering a 100% natural range of fruit pulps, with no added sugar, to provide 
+              our customers with an authentic Colombian culinary
               <br/>
               <br/>
-              Nos fruits exotiques dont le corossol, la curuba, la feijoa, la goyave, le lulo, le maracuja,
-              la mûre des Andes, et le tamarillo vous permettront d’apporter une nouvelle gamme de
-              saveurs et d’arômes à vos cocktails, glaces, confitures, pâtes de fruit, sauces, desserts,
-              et bien d&#39;autres choses!
+              Our exotic fruits, including soursop, curuba, feijoa, guava, lulo, passion fruit, Andean blackberry, 
+              and tamarillo, will allow you to bring a new range of flavors and aromas to your cocktails, ice creams, 
+              jams, fruit pastes, sauces, desserts, and much more!
               <br/>
               <br/>
-              Ainsi, depuis 2023, nous faisons découvrir la vraie richesse naturelle de la Colombie
-              aux professionnels comme aux particuliers dans les différents bars, les restaurants et
-              les glaciers de Lyon, Marseille et Paris et ailleurs.
+              Since 2023, we have been introducing the true natural bounty of Colombia to professionals 
+              and individuals alike in various bars, restaurants, and ice cream parlors in Lyon, 
+              Marseille, Paris, and beyond.
             </div>
         </div>
       </main>

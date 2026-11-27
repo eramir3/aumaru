@@ -80,12 +80,12 @@
             href="<?php echo esc_url(home_url('/about-us')); ?>"
             class="flex lg:px-3 py-2 items-center text-gray-600 hover:text-gray-900 font-raleway"
           >
-            <span>QUI SOMMES-NOUS</span>
+            <span>ABOUT US</span>
           </a>
         </li>
         <li>
           <div class="dropdown flex lg:px-3 py-2 items-center text-gray-600 hover:text-gray-900 font-raleway">
-            <span class="dropbtn">PRODUITS</span>
+            <span class="dropbtn">PRODUCTS</span>
             <span class="dashicons dashicons-arrow-down"></span>
             <div class="dropdown-content">
               <?php if ($pulp_category) : ?>
@@ -93,7 +93,7 @@
                   href="<?php echo esc_url(get_term_link($pulp_category)); ?>"
                   class="flex lg:px-3 py-2 items-center text-gray-600 hover:text-gray-900 font-raleway"
                 >
-                  <span>PULPE DE FRUIT</span>
+                  <span>FRUIT PULP</span>
                 </a>
               <?php endif; ?>
               <?php if ($dried_category) : ?>
@@ -101,7 +101,7 @@
                   href="<?php echo esc_url(get_term_link($dried_category)); ?>"
                   class="flex lg:px-3 py-2 items-center text-gray-600 hover:text-gray-900 font-raleway"
                 >
-                  <span>FRUITS SÉCHÉS</span>
+                  <span>DRIED FRUIT</span>
                 </a>
               <?php endif; ?>
             </div>
@@ -112,31 +112,31 @@
             href="<?php echo esc_url(home_url('/2025/02/20/livre-de-recettes/')); ?>"
             class="flex lg:px-3 py-2 items-center text-gray-600 hover:text-gray-900 font-raleway"
           >
-            <span>RECETTES</span>
+            <span>RECIPES</span>
           </a>
         </li>
         <li>
           <div class="dropdown flex lg:px-3 py-2 items-center text-gray-600 hover:text-gray-900 font-raleway">
-            <span class="dropbtn">CONNAÎTRE PLUS</span>
+            <span class="dropbtn">LEARN MORE</span>
             <span class="dashicons dashicons-arrow-down"></span>
             <div class="dropdown-content">
               <a
                 href="<?php echo esc_url(home_url('/learn-more')); ?>"
                 class="flex lg:px-3 py-2 items-center text-gray-600 hover:text-gray-900 font-raleway"
               >
-                <span>NOUVELLES</span>
+                <span>NEWS</span>
               </a>
               <a
                 href="<?php echo esc_url(home_url('/events')); ?>"
                 class="flex lg:px-3 py-2 items-center text-gray-600 hover:text-gray-900 font-raleway"
               >
-                <span>ÉVÉNEMENTS</span>
+                <span>EVENTS</span>
               </a>
               <a
                 href="<?php echo esc_url(home_url('/services')); ?>"
                 class="flex lg:px-3 py-2 items-center text-gray-600 hover:text-gray-900 font-raleway"
               >
-                <span>SERVICE TRAITEUR</span>
+                <span>CATERING SERVICE</span>
               </a>
             </div>
           </div>

@@ -48,7 +48,7 @@
       >
         <div class="text-[#F9F8EA] font-montserrat text-6xl">AUMARÚ</div>
         <div class="text-[#F9F8EA] text-3xl" style="font-family: nexa-light">
-          PULPE DE FRUIT
+          FRUIT PULP
         </div>
       </aside>
       <aside class="w-fit top-[280px] right-12 lg:absolute m-auto mt-12 lg:m-0">
@@ -69,7 +69,7 @@
       class="text-[#F9F8EA] text-center mt-6 lg:pr-10 text-lg"
       style="font-family: nexa-light"
     >
-      PULPE DE FRUIT SANS SUCRES AJOUTÉS - 100% NATURELLES
+      FRUIT PULP WITH NO ADDED SUGAR - 100% NATURAL
     </div>
   </main>
 <?php wp_footer(); ?>

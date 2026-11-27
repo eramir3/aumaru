@@ -14,7 +14,7 @@
         class="text-[#EFC897] font-extrabold text-3xl text-center"
         style="font-family: nexa-bold"
       >
-        EN SAVOIR PLUS
+        LEARN MORE
       </h2>
       <p class="pt-8 max-w-96" style="font-family: nexa-light"><?php the_content(); ?></p>
     </div>

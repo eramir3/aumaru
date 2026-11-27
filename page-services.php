@@ -13,11 +13,10 @@
         class="text-white p-6 mx-2 mt-12 max-w-3xl"
       >
         <p class="text-xl" style="font-family: nexa-light">
-          Avez-vous un événement pour 50, 100, 200, 300 ou encore plus de personnes? <br /> <br />
-          Souhaitez-vous proposer une alternative de boissons différent pour votre événement? <br /> <br />
-          Avec nos machines de jus et de granité nous pouvons vous aider à apporter un touche
-          éxotique et différent à votre événement! <br /> <br />
-          N’hésitez pas à nous contacter pour réaliser un devis sur mesure!
+          Are you hosting an event for 50, 100, 200, 300, or even more people? <br /> <br />
+          Would you like to offer a different beverage option for your event? <br /> <br />
+          With our juice and slushie machines, we can help you add an exotic and unique touch to your event! <br /> <br />
+          Don't hesitate to contact us for a customized quote! <br /> <br />
         </p>
       </div>
     </div>
