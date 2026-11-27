@@ -21,7 +21,7 @@ defined( 'ABSPATH' ) || exit;
 
 ?>
 <div class="text-[#EFC897] font-extrabold pb-8">
-	<?php echo esc_html__( 'La commande minimale pour la région lyonnaise est de 3 produits. Pour le reste de l\'Europe, elle est de 6 produits.', 'aumaru' ); ?>
+	<?php echo esc_html__( 'The minimum order for the Lyon region is 3 products. For the rest of Europe, the minimum order is 6 products.', 'aumaru' ); ?>
 </div>
 <?php
 
